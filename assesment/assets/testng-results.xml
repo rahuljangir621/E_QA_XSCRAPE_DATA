@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-11T15:24:34Z" name="Test Suite for Buildout" finished-at="2025-12-11T15:25:46Z" duration-ms="71926">
+    <groups>
+    </groups>
+    <test started-at="2025-12-11T15:24:34Z" name="Test Cases for Buildout" finished-at="2025-12-11T15:25:46Z" duration-ms="71926">
+      <class name="demo.TestCases">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:demo.TestCases@5af3a0f]" started-at="2025-12-11T20:54:34Z" name="startBrowser" finished-at="2025-12-11T20:54:41Z" duration-ms="6815" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startBrowser -->
+        <test-method signature="testCase01()[pri:0, instance:demo.TestCases@5af3a0f]" started-at="2025-12-11T20:54:41Z" name="testCase01" finished-at="2025-12-11T20:55:10Z" duration-ms="29630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase01 -->
+        <test-method signature="testCase02()[pri:0, instance:demo.TestCases@5af3a0f]" started-at="2025-12-11T20:55:10Z" name="testCase02" finished-at="2025-12-11T20:55:44Z" duration-ms="33638" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase02 -->
+        <test-method is-config="true" signature="endTest()[pri:0, instance:demo.TestCases@5af3a0f]" started-at="2025-12-11T20:55:44Z" name="endTest" finished-at="2025-12-11T20:55:46Z" duration-ms="1763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endTest -->
+      </class> <!-- demo.TestCases -->
+    </test> <!-- Test Cases for Buildout -->
+  </suite> <!-- Test Suite for Buildout -->
+</testng-results>
